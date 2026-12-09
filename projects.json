@@ -1,0 +1,171 @@
+{
+  "_readme": "Source of truth for every project card on the site (homepage grids, each case study's See more work) and for sitemap.xml. Edit here, then run: node scripts/build-cards.mjs. Order in this list is the order on the site. visible:false hides a project everywhere and marks its page noindex; its page stays reachable by direct link. Tags and highlights are for matching projects to job postings: keep them to what the case study or Resumes/Resume_Original.md confirms, and mark a highlight that isn't on the page.",
+  "site": {
+    "origin": "https://nicolec.xyz",
+    "home": { "lastmod": "2026-10-08", "changefreq": "monthly", "priority": "1.0" }
+  },
+  "projects": [
+    {
+      "id": "masking-in-boards",
+      "kind": "case-study",
+      "visible": true,
+      "href": "case-studies/masking-in-boards/",
+      "title": "Raspberry AI: A New Way to Mask",
+      "summary": "Introduced a new interaction model that keeps fashion designers in context, speeding up their workflow.",
+      "year": "2026",
+      "role": "Product Designer",
+      "thumb": { "src": "case-studies/masking-in-boards/Assets/00still.webp", "width": 1512, "height": 982 },
+      "hover": "case-studies/masking-in-boards/Assets/web/00-hover.mp4?v=6f170959",
+      "sitemap": { "lastmod": "2026-10-08", "changefreq": "yearly", "priority": "0.8" },
+      "client": "Raspberry AI (client of Interlude, where Nicole worked)",
+      "context": "Agency work at Interlude; shipped & live",
+      "tags": {
+        "skills": ["interaction design", "product design", "prototyping", "accessibility", "design patterns", "UI design", "developer handoff", "AI product design", "complex workflow design", "rapid prototyping", "reusable components", "component documentation"],
+        "domains": ["generative AI", "AI creative tools", "fashion", "B2B SaaS", "design tools"],
+        "platforms": ["web app", "canvas workspace"],
+        "methods": ["prototyping with Claude", "live demos to stakeholders", "tradeoff decisions", "pattern documentation", "scalable patterns", "weekly demos", "cross-functional collaboration", "communicating design rationale", "AI prototyping"]
+      },
+      "highlights": [
+        "Redesigned masking from a modal into a mode on the Boards canvas, removing a context switch from each iteration",
+        "Pushed for a masking mode over porting the modal developers favored",
+        "Prototyped masking mode with Claude and demoed it live; shipped mostly as designed",
+        "Documented the masking toolbar as a reusable pattern that gave edit mode a path from modal to mode",
+        "Championed a canvas mode over the old masking modal, saving a step on every edit (from Resume_Original.md; not on the case study page)",
+        "Documented the canvas mode pattern and reusable components so the team could build consistently (from Resume_Original.md; not on the case study page)",
+        "Prototyped interactions with Claude Code and walked product and engineering through them in weekly demos (from Resume_Original.md; not on the case study page)"
+      ]
+    },
+    {
+      "id": "guardrail-system",
+      "kind": "case-study",
+      "visible": true,
+      "href": "case-studies/guardrail-system/",
+      "title": "Guardrail: A System for Designers & Developers",
+      "summary": "Reduced developers’ custom styling by 90% and gave designers the foundation to expand the product.",
+      "year": "2025",
+      "role": "Lead Product Designer",
+      "thumb": { "src": "case-studies/guardrail-system/Assets/00.webp", "width": 1600, "height": 1058 },
+      "hover": "case-studies/guardrail-system/Assets/web/00-hover.mp4?v=12913852",
+      "sitemap": { "lastmod": "2026-10-08", "changefreq": "yearly", "priority": "0.8" },
+      "client": "Guardrail (client of Interlude, where Nicole worked); acquired by Rain in June 2026",
+      "context": "Agency work at Interlude; shipped",
+      "tags": {
+        "skills": ["design systems", "design tokens", "accessibility", "WCAG", "dark mode", "responsive design", "data tables", "UI audit", "redesign", "iconography", "typography", "user behavior analysis", "behavioral insights", "product analytics", "data-informed design", "AI product design", "conversational design", "AI chat assistant", "UX audits"],
+        "domains": ["security", "blockchain", "web3", "B2B SaaS", "dashboards", "developer tools", "AI"],
+        "platforms": ["web app", "responsive web", "mobile web"],
+        "methods": ["design-engineering collaboration", "token naming with developers", "component libraries", "leading design", "session recordings", "session replay", "Smartlook", "observing user behavior", "qualitative research", "iterating on user insights", "weekly sprint demos", "design QA", "communicating design rationale", "cross-functional collaboration", "agile", "working with product and engineering"]
+      },
+      "highlights": [
+        "Developers wrote around 90% less custom styling with the design system",
+        "Co-created a semantic token taxonomy with Guardrail’s front-end developer",
+        "Flagged components pass AAA in light and dark mode; every other component passes at least AA",
+        "System evolved into the next step of Rain’s design system after the acquisition",
+        "Watched Smartlook session recordings to understand user behavior and guide design decisions (from Resume_Original.md; not on the case study page)",
+        "Designed an AI chat assistant that recommended security checks for technical users to review and configure (from Resume_Original.md; not on the case study page)",
+        "Led UX audits, the redesign, and new features with 2 other designers (from Resume_Original.md; not on the case study page)",
+        "Built a responsive table template with a mobile list view that 3 designers used to keep dense data clear (from Resume_Original.md; not on the case study page)",
+        "Hosted weekly sprint demos with product and engineering, explaining design rationale and running QA on builds (from Resume_Original.md; not on the case study page)"
+      ]
+    },
+    {
+      "id": "workflow-tutorials",
+      "kind": "case-study",
+      "visible": true,
+      "href": "case-studies/workflow-tutorials/",
+      "title": "Raspberry AI: From Tools to Workflows",
+      "summary": "Unified fragmented tools into guided workflows, leading 68.5% of fashion designers who start one to generate.",
+      "year": "2026",
+      "role": "Product Designer",
+      "thumb": { "src": "case-studies/workflow-tutorials/Assets/00new.webp", "width": 1600, "height": 1039 },
+      "hover": "case-studies/workflow-tutorials/Assets/web/00-hover.mp4?v=52d6ec94",
+      "sitemap": { "lastmod": "2026-10-08", "changefreq": "yearly", "priority": "0.8" },
+      "client": "Raspberry AI (client of Interlude, where Nicole worked)",
+      "context": "Agency work at Interlude; shipped & live",
+      "tags": {
+        "skills": ["onboarding", "user education", "product design", "interaction design", "accessibility", "design patterns", "funnel analysis", "AI product design", "complex workflow design", "multi-step flows", "data-informed design", "data analysis", "post-launch analysis", "drop-off analysis", "rapid prototyping"],
+        "domains": ["generative AI", "AI creative tools", "fashion", "B2B SaaS", "activation", "product-led growth"],
+        "platforms": ["web app", "canvas workspace"],
+        "methods": ["prototyping with Claude Code", "handoff working sessions", "metrics", "scalable patterns", "pattern documentation", "weekly demos", "cross-functional collaboration", "communicating design rationale", "AI prototyping"]
+      },
+      "highlights": [
+        "68.5% of designers who started a workflow (382 of 558) went on to generate, over 90 days in Classic",
+        "Replaced a human onboarding call with workflow tutorials that cross several tools",
+        "One pattern (entry point, tracker, step sequence) runs four workflows in both Classic and Boards",
+        "Reduced-motion and keyboard-reachable tutorial controls",
+        "Analyzed post-launch funnel data from 1,168 designers and traced most drop-off to the workflow entry point",
+        "Prototyped interactions with Claude Code and walked product and engineering through them in weekly demos (from Resume_Original.md; not on the case study page)"
+      ]
+    },
+    {
+      "id": "loblaw-voice-assistant",
+      "kind": "case-study",
+      "visible": true,
+      "href": "case-studies/loblaw-voice-assistant/",
+      "title": "Loblaw Digital: An AI Shopping Assistant",
+      "summary": "Turned static signage into voice-guided way-finding, with tailored solutions across app and kiosk.",
+      "year": "2025",
+      "role": "Designer & Prototyper",
+      "thumb": { "src": "case-studies/loblaw-voice-assistant/Assets-new/web/00-card.webp?v=1539264c", "width": 1600, "height": 1064 },
+      "hover": "case-studies/loblaw-voice-assistant/Assets-new/web/00-hover.mp4?v=62e7004f",
+      "sitemap": { "lastmod": "2026-10-08", "changefreq": "yearly", "priority": "0.8" },
+      "client": "Loblaw Digital (industry project, University of Waterloo MDEI program)",
+      "context": "10-day academic industry project with a seven-person team; Figma prototype and pitch, not shipped",
+      "tags": {
+        "skills": ["user research", "usability testing", "competitive analysis", "personas", "conversational AI", "voice UI", "prototyping", "onboarding", "privacy and consent", "AI product design", "conversational design", "AI replies", "permissions UX", "rapid prototyping"],
+        "domains": ["AI assistants", "retail", "grocery", "way-finding", "omnichannel"],
+        "platforms": ["mobile app", "kiosk", "in-store"],
+        "methods": ["two rounds of user testing", "interviews", "pitching", "team collaboration", "10-day sprint", "usability testing", "iterating on test findings"]
+      },
+      "highlights": [
+        "Designed Lola, an AI assistant that guides shoppers by voice or chat in the PC Express app, plus an in-store kiosk",
+        "Changed Lola’s icon after five of six round-one testers missed or misread it",
+        "A store employee in testing called it “a tool that we need in the store”",
+        "Prototyped an AI shopping assistant for the PC Express app in a 10-day sprint with a 7-person team, reworking onboarding, permissions, and AI replies across 2 rounds of usability testing (from Resume_Original.md; not on the case study page)"
+      ]
+    },
+    {
+      "id": "pixie",
+      "kind": "ai-build",
+      "visible": true,
+      "href": "pixie/",
+      "external": true,
+      "title": "Prompt Pixie: A Prompt Journal",
+      "summary": "Randomized journal prompts with a built-in timer.",
+      "year": "2026",
+      "role": "Built with Claude Code",
+      "thumb": { "src": "pixie/thumb.webp", "width": 1600, "height": 1056 },
+      "sitemap": { "lastmod": "2026-09-28", "changefreq": "monthly", "priority": "0.6" },
+      "tags": {
+        "skills": ["AI-assisted development", "front-end", "product design", "responsive design", "shipping"],
+        "domains": ["journaling", "consumer apps"],
+        "platforms": ["web app", "mobile web"],
+        "methods": ["building with Claude Code"]
+      },
+      "highlights": [
+        "Designed and shipped as a responsive web app (from Resume_Original.md; not on the case study page)"
+      ]
+    },
+    {
+      "id": "peapal",
+      "kind": "ai-build",
+      "visible": true,
+      "href": "peapal/",
+      "external": true,
+      "title": "PeaPal: A Fiber Tracking Garden",
+      "summary": "Log meals, track daily fiber, and see your top foods.",
+      "year": "2026",
+      "role": "Built with Claude Code",
+      "thumb": { "src": "peapal/thumb.webp", "width": 1600, "height": 1056 },
+      "sitemap": { "lastmod": "2026-09-28", "changefreq": "monthly", "priority": "0.6" },
+      "tags": {
+        "skills": ["AI-assisted development", "front-end", "product design", "data visualization", "responsive design", "shipping"],
+        "domains": ["health", "nutrition tracking", "consumer apps"],
+        "platforms": ["web app", "mobile web"],
+        "methods": ["building with Claude Code"]
+      },
+      "highlights": [
+        "Designed and shipped as a responsive web app (from Resume_Original.md; not on the case study page)"
+      ]
+    }
+  ]
+}

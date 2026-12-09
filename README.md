@@ -27,7 +27,9 @@ everything else is local.
 | `assets/favicon.png` | Favicon (the seal mark) |
 | `assets/seal.png` | Same mark, kept separately for reuse |
 | `assets/social-card.png` | **You need to add this** — 1200×630 PNG for link previews |
-| `robots.txt`, `sitemap.xml` | Basic SEO |
+| `projects.json` | Every project card's content, order and visibility, plus tags for matching work to job postings |
+| `scripts/build-cards.mjs` | Run `node scripts/build-cards.mjs` after editing `projects.json`: rewrites the cards and `sitemap.xml` |
+| `robots.txt`, `sitemap.xml` | Basic SEO (`sitemap.xml` is generated from `projects.json`) |
 | `.nojekyll` | Tells GitHub Pages to serve files as-is (no Jekyll processing) |
 | `CNAME` | Created later, when you attach a custom domain |
 

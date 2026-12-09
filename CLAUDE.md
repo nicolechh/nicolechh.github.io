@@ -16,6 +16,10 @@ Read [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md) first and follow it. It holds the toke
 
 `pixie/` and `peapal/` are self-contained apps with their own styles. They don't use `styles.css`.
 
+## Project cards
+
+Every project card (homepage Selected Work and AI Builds, each case study's See more work) and `sitemap.xml` are generated from `projects.json`. Edit the project there, never the card HTML between the `<!-- cards:... -->` markers, then run `node scripts/build-cards.mjs` from the repo root (`--check` only reports). `"visible": false` hides a project everywhere and marks its page noindex. A new case study needs an entry plus a `<!-- cards:more -->` block in its page. Each entry's `tags` and `highlights` are for matching work to job postings: keep them to what that case study or `Resumes/Resume_Original.md` confirms, and mark any highlight that isn't on the page. The homepage link-preview image (`assets/social-card.png`) is not generated; rebuild it when the set of visible case studies changes.
+
 ## Cache-busting
 
 Local CSS/JS links carry a `?v=<first 8 chars of the file's md5>` stamp. When you change a stamped file, re-stamp its links on every page that uses it, so phones don't keep stale copies.
