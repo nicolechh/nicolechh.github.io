@@ -41,7 +41,7 @@
       "visible": true,
       "href": "case-studies/guardrail-system/",
       "title": "Guardrail: A System for Designers & Developers",
-      "summary": "Reduced developers’ custom styling by 90% and gave designers the foundation to expand the product.",
+      "summary": "Reduced the amount of custom CSS written by developers by ~90% and gave designers the foundation to expand the product.",
       "year": "2025",
       "role": "Lead Product Designer",
       "thumb": { "src": "case-studies/guardrail-system/Assets/00.webp", "width": 1600, "height": 1058 },
@@ -56,7 +56,7 @@
         "methods": ["design-engineering collaboration", "token naming with developers", "component libraries", "leading design", "session recordings", "session replay", "Smartlook", "observing user behavior", "qualitative research", "iterating on user insights", "weekly sprint demos", "design QA", "communicating design rationale", "cross-functional collaboration", "agile", "working with product and engineering"]
       },
       "highlights": [
-        "Developers wrote around 90% less custom styling with the design system",
+        "Developers wrote around 90% less custom CSS with the design system (developer-reported)",
         "Co-created a semantic token taxonomy with Guardrail’s front-end developer",
         "Flagged components pass AAA in light and dark mode; every other component passes at least AA",
         "System evolved into the next step of Rain’s design system after the acquisition",
