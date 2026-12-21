@@ -41,7 +41,7 @@
       "visible": true,
       "href": "case-studies/guardrail-system/",
       "title": "Guardrail: A System for Designers & Developers",
-      "summary": "Reduced the amount of custom CSS written by developers by ~90% and gave designers the foundation to expand the product.",
+      "summary": "Reduced the amount of custom CSS written by ~90% (developer-reported) and gave designers the foundation to expand the product.",
       "year": "2025",
       "role": "Lead Product Designer",
       "thumb": { "src": "case-studies/guardrail-system/Assets/00.webp", "width": 1600, "height": 1058 },
